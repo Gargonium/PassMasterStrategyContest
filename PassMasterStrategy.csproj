@@ -7,6 +7,4 @@
         <LangVersion>latest</LangVersion>
     </PropertyGroup>
 
-    <!-- Без внешних NuGet-зависимостей: только BCL. -->
-
 </Project>
